@@ -3,8 +3,8 @@
 
 Followoing is a list of commands used to create levels (most of them are self-explanatory and can be found in Keywords.java).
 
-Command             | Effect                                                               |
---------------------|----------------------------------------------------------------------|
+Command                 | Effect                                                           |
+------------------------|------------------------------------------------------------------|
 **empty line**          | asks the player to press OK to continue                          |             
 **$clear$**             | clears the console                                               |
 **$showSolution$**      | shows the solution of the current level                          |  
