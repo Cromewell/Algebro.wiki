@@ -1,4 +1,4 @@
-Welcome to the Algebro wiki!
+## Welcome to the Algebro wiki!
 
 
 Followoing is a list of commands used to create levels (most of them are self-explanatory and can be found in Keywords.java).
