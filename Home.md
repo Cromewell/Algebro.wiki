@@ -5,6 +5,6 @@ Follwoing a list of commands used to create levels (most of them are self-explan
 
 Command     | Effect                     |
 ------------|----------------------------|
-empty line  | asks the player to press OK|
+empty line  | asks the player to press OK<br>|
             | to continue.               |
 ------------|----------------------------|
