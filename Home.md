@@ -3,8 +3,7 @@ Welcome to the Algebro wiki!
 
 Follwoing a list of commands used to create levels (most of them are self-explanatory and can be found in Keywords.java).
 
-Command     | Effect                     |
-------------|----------------------------|
-empty line  | asks the player to press OK<br>|
-            | to continue.               |
-------------|----------------------------|
+Command     | Effect                                       |
+------------|----------------------------------------------|
+empty line  | asks the player to press OK<br> to continue. |               
+------------|----------------------------------------------|
